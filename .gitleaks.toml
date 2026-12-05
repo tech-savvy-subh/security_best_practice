@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-password-assignment"
+description = "Hardcoded password variable assignment"
+regex = '''(?i)\b\w*(pswd|password|passwd|pwd|secret)\w*\b\s*[:=]\s*["'][^"']{4,}["']'''
