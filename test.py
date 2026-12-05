@@ -1,2 +1,2 @@
-pswd = "Jishu@123"
+pswd = " Jishu@123"
 print(pswd)
