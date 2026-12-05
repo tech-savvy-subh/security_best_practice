@@ -1,2 +1,2 @@
-pswd = " Jishu@123"
-print(pswd)
+DB_PASSWORD = " Jishu@123"
+print(DB_PASSWORD)
